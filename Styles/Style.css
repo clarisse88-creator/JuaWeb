@@ -1,0 +1,544 @@
+ body{
+   margin: 0; 
+   position: relative;
+   }
+    header{
+            background-color: whitesmoke;
+            height: max-content;
+            width: 100%;
+            position: sticky;
+            top: 0;
+            padding: 15px;
+            z-index: 2;
+         }
+         nav{
+        display: flex;
+        justify-content: space-between;
+        padding-left: 20px;
+        padding-right: 50px;
+         }
+
+         div{
+        margin: 0;
+        position: relative;
+         }
+         header ul{
+         display: flex;
+         list-style: none;
+         gap: 20px;
+         }
+         header div ul li a{
+         text-decoration: none;
+          color: orange; 
+          font-weight: 900;
+         }
+         header div ul li a:hover{
+            color: blue;
+         }
+
+         /*====================Main content style=========================*/
+
+            .main-content
+            {
+            width: 100%;
+            background: linear-gradient(to right,rgba(0, 0, 255, 0.61), rgba(255, 255, 255, 0.208) );
+            height: 70vh;
+            position: relative;
+            }
+            
+   
+    .content{
+            width: 40%;
+            height: 60%;
+            position: absolute;
+            left: 0;
+            padding: 0;
+            margin: 20px 10px;
+            color: white;
+            font-size: 20px;
+        }
+        video{
+            width: 100%;
+            height: 100%;
+            position: absolute;
+            top:0;
+            object-fit: fill;  
+            z-index: -1;          
+        }
+        .content h1{
+            font-weight: 900;
+            color:white;
+            font-weight:800 ;
+        }
+        .content button{
+            display: block;
+            background-color: orange;
+            padding: 10px 50px;
+            border: 0px;
+            border-radius: 4px;
+            margin-top:25px;
+            width: 70%;
+            font-size: 18px;
+            font-weight: 700;
+            color: blue;
+
+        }
+        
+
+        
+        .content h1 span{
+            color: orange;
+            display: block;
+            font-weight: 900;
+        }
+    
+        
+        /*===========================footer style=====================*/
+        footer{
+            background-color: orange;
+            margin: 0;
+            align-items: center;
+            justify-items: center;
+            text-align: center;
+            
+         }
+          .follow{
+            margin-left: 40px ;
+            margin-top: 0;
+            color: white;
+            padding: 5px;
+            margin-bottom: 0px;
+        }
+        footer ul{
+           
+         margin: 0;
+            list-style: none;
+            display: flex;
+            gap: 10px;
+        }
+
+      footer ul li a{
+         color: white;
+         text-decoration: none;
+      }
+      .line{
+         width: 90%;
+         height: 2px;
+         background-color: white;
+         margin-top: 15px;
+      }
+       footer p{
+            color: white;
+            margin-bottom: 0;
+            padding-bottom: 10px;
+        }
+        /*========================== login page style=========================*/
+      /* main{
+        height: 70vh;
+      }   */
+        .logincontainer{
+          border: 0px solid blue;  
+          width: 30%; 
+          display: flex;
+          justify-content: center;
+          padding: 30px 35px;
+          margin:70px auto ;
+          margin-top: 100px;
+          border-radius: 4px;
+          background-color: white;
+          box-shadow: 0px 10px 20px blue;
+        }
+        .logincontainer  img{
+            align-items: center;
+            padding-left: 120px;
+            margin: 0px;
+        }
+        .logincontainer p{
+            text-align: center;
+            font-size: 30px;
+            font-weight: 500;
+            color: blue;
+            margin: 0px;
+            
+        }
+        .logincontainer input{
+            border: 1px solid blue;
+            border-radius: 4px;
+            height: 35px;
+            width: 400px;
+            padding: 10px;
+            text-align: center;
+            box-sizing: border-box;
+           
+        }
+        .logincontainer input:focus{
+            border: 1px solid blue;
+            outline: none;
+
+        }
+        
+        .logincontainer label {
+            font-size: 15px;
+            font-weight: 700;
+            color: blue;
+            display: block;
+                }
+          .logincontainer button{
+            background-color: blue;
+            width: 400px ;
+            height: 40px;
+            color: white;
+            font-size: 15px;
+            border-radius: 5px;
+            
+            
+
+          }
+        .logincontainer button:hover{
+            background-color: white;
+            color: blue;
+            border: 1px solid blue;
+
+        }
+        .form-group{
+            margin-top: 10px;
+            margin-bottom: 15px;
+
+        }
+
+        /*=================================Register styles==================================*/
+      .main-register{
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        justify-content: center;
+        gap: 7px;
+        padding: 20px;
+        margin: auto;
+        max-width: 400px;
+        background-color:white;
+        border-radius: 5px;
+        box-shadow:2px 10px 10px blue;
+        margin-bottom: 50px;
+        margin-top: 50px;
+      }
+
+
+
+
+      
+      .main-register h1{
+        color:blue;
+        font-size: 2em;
+        margin-bottom: 10px;
+        align-self: center;
+
+      }
+      .main-register label{
+        color: blue;
+        font-weight: 500;
+        font-size: 15px;
+        margin-bottom: 0px;
+      }
+      .main-register input{
+        padding: 5px;
+        margin-top: 1px;
+        border: 1px solid blue;
+        border-radius: 5px;
+        font-size: 1em;
+        width: 100%;
+        box-sizing: border-box;
+        text-align: center;
+      
+       
+      }
+      .main-register input:focus{
+        border: 1px solid blue;
+            outline: none;
+      }
+
+      .main-register select{
+        padding: 5px;
+        margin-top: 5px;
+        border: 1px solid blue;
+        border-radius: 5px;
+        font-size: 1em;
+        width: 100%;
+        background-color: white;
+      }
+      .main-register button{
+        width: 100%;
+        padding: 10px;
+        background-color: blue;
+        color: white;
+        border: none;
+        border-radius: 5px;
+        font-size: 1em;
+        cursor: context-menu;
+        margin: 5px;
+      }
+      .main-register button:hover{
+        background-color: white;
+        color: blue;
+        border: 1px solid blue;
+      }
+        .main-register  img{
+            align-items: center;
+            padding-left: 120px;
+            margin: 0px;
+          }
+          /*===============================Member styles=====================================*/
+
+            .main-form{
+              margin: 30px auto;
+              background: white;
+              box-shadow:1px 2px 10px gray;
+              width: 60%;
+              padding: 20px 30px;
+              border-radius: 10px;
+            }
+            .main-form h2{
+              color:rgba(44, 119, 187 ); 
+              text-align: center;
+            }
+            .Members{
+              border: 1px solid rgba(44, 119, 187 );
+              border-radius: 3px;
+               box-shadow:1px 2px 10px gray;
+               height: 60vh;
+               overflow: auto;
+               position: relative;
+               width: 100%;
+               
+               
+               
+            }
+            .Members table{
+              width: max-content;
+              border-collapse: collapse;
+
+            }
+             table thead {
+              background-color: rgba(44, 119, 187 );
+              color: azure;
+              text-transform: uppercase;
+              position: sticky;
+              top: 0;
+              z-index: 10;
+            }
+              tbody tr{
+              border-bottom: 1px solid rgba(44, 119, 187 ); 
+              background-color: white;
+
+             }
+             tbody tr:nth-child(even){
+              background-color: azure;
+             }
+            
+             
+             tbody tr:hover{
+              transform: translate(-1px);
+              box-shadow:0px 5px 10px gray;
+             }
+             tr th{
+              padding: 15px;
+             }
+             tr td{
+              padding: 9px;
+              text-align: center;
+              cursor: pointer;
+             }
+
+             tr td:nth-child(2){
+               position: sticky;
+               left: 30px;
+               background-color: inherit ;
+                  
+             }
+               tr td:nth-child(1){
+               position: sticky;
+               left: 0px;
+               background-color: inherit;
+               
+             }
+               tr th:nth-child(2){
+               position: sticky;
+               left: 30px;
+               background-color: rgba(44, 119, 187 ); 
+               
+             }
+               tr th:nth-child(1){
+               position: sticky;
+               left: 0px;
+               background-color:  rgba(44, 119, 187 ); 
+               
+             }
+             .Status{
+              padding: 3px 10px;
+              border-radius: 3px;
+              font-weight: 700;
+              box-sizing: border-box;
+             }
+             .activebudge{
+              background-color:#a3eed6 ;
+              color:#1cd599 ;
+              
+             }
+              .inactivebudge{
+              background-color:#fef3ee ;
+              color:#f6985d ;
+              
+              }
+              .deletedbudge{
+              background-color:#f7b0b1 ;
+              color:#ea3a3d ;
+              
+              }
+
+
+    /*============================================================Contact style========================================================*/
+   .CONTACT {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  
+   }
+
+.CONTACT {
+  background: #f9f9fb;
+  color: #333;
+}
+
+.allcontainer {
+  display: flex;
+  flex-wrap: wrap;
+  width: 1200px;
+  margin: 50px auto;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.06);
+  overflow: hidden;
+  position: relative;
+  height: 50%;
+  z-index: -1;
+  justify-content: center;
+
+}
+
+.left-column {
+  flex: 1;
+  min-width: 300px;
+  background: #f5f4ff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 30px;
+}
+
+.left-column img {
+  max-width: 100%;
+  border-radius: 10px;
+  margin-bottom: 30px;
+}
+
+.contact-info p {
+  margin-bottom: 20px;
+  color: #555;
+}
+
+.right-column {
+  flex: 1.5;
+  padding: 40px;
+}
+
+.right-column h1 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.right-column p {
+  margin-bottom: 30px;
+  color: #666;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+}
+
+  .form label {
+  margin-top: 20px;
+  margin-bottom: 5px;
+  font-weight: 500;
+}
+
+   .form input[type="text"],
+    .form input[type="email"],
+   .form input[type="tel"],
+  textarea,
+select {
+  padding: 10px;
+  border: 1px solid blue;
+  border-radius: 5px;
+  font-size: 16px;
+  width: 100%;
+  box-sizing: border-box;
+  
+}
+
+.phone-group {
+  display: flex;
+  gap: 10px;
+}
+
+.phone-group select {
+  width: 100%;
+}
+
+textarea {
+  resize: vertical;
+}
+
+
+.send {
+  margin-top: 25px;
+  padding: 14px;
+  background-color: blue;
+  color: white;
+  border: none;
+  font-size: 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+button:hover {
+  background-color: blue;
+}
+
+  .container {
+    flex-direction: column;
+  }
+
+  .left-column,
+  .right-column {
+    padding: 20px;
+  }
+
+  .phone-group {
+    flex-direction: column;
+  }
+
+  .phone-group select {
+    width: 100%;
+  }
+   .CONTACT input:focus{
+        border: 1px solid blue;
+            outline: none;
+
+  }
+   textarea:focus{
+        border: 1px solid blue;
+            outline: none;
+
+  }
